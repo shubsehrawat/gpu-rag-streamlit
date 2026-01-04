@@ -1,0 +1,19 @@
+# UI
+streamlit
+
+# GPU embeddings
+torch
+sentence-transformers
+
+# Vector DB
+qdrant-client>=1.15,<2.0
+langchain>=1.2,<2.0
+langchain-core>=1.2,<2.0
+langchain-community
+langchain-qdrant>=1.1,<2.0
+
+# Utils
+python-dotenv
+unstructured
+pdfminer.six
+numpy>=1.26,<2.0

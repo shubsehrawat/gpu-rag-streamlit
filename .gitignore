@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Qdrant local DB
+qdrant_gpu/qdrant_gpu/
+
+# PDFs (optional)
+*.pdf
+
+# Streamlit cache
+.streamlit/
